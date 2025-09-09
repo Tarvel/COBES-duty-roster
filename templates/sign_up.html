@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COBES GROUP 12 SIGN UP FORM</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <style>
+
+        #confirmationModal {
+            transition: opacity 0.3s ease-in-out;
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-gray-50 to-blue-100 flex items-center justify-center min-h-screen p-4 font-sans">
+    <div class="bg-white p-8 rounded-xl shadow-xl w-full max-w-md">
+        <div class="text-center mb-8">
+            <h2 class="text-3xl font-extrabold bg-clip-text text-transparent bg-green-600">
+                COBES GROUP 12
+            </h2>
+            <p class="text-gray-500 mt-2">Member Sign-up</p>
+        </div>
+        
+        <form id="signupForm" class="space-y-6">
+
+            <div class="relative">
+                <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+                    <svg class="h-5 w-5 text-gray-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                        <path fill-rule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z" clip-rule="evenodd" />
+                    </svg>
+                </div>
+                <input type="text" id="name" name="name" placeholder="Full Name" required
+                       class="mt-1 block w-full pl-10 px-3 py-2 border border-gray-300 rounded-md shadow-sm placeholder-gray-400 focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm">
+            </div>
+
+            <div class="relative">
+                <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+                     <svg class="h-5 w-5 text-gray-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                        <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z" />
+                    </svg>
+                </div>
+                <input type="tel" id="phone" name="phone" placeholder="Phone Number" required
+                       class="mt-1 block w-full pl-10 px-3 py-2 border border-gray-300 rounded-md shadow-sm placeholder-gray-400 focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm">
+            </div>
+
+            <div class="relative">
+                <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+                    <svg class="h-5 w-5 text-gray-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                        <path fill-rule="evenodd" d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a1 1 0 110 2h-3a1 1 0 01-1-1v-2a1 1 0 00-1-1H9a1 1 0 00-1 1v2a1 1 0 01-1 1H4a1 1 0 110-2V4zm3 1h2v2H7V5zm2 4H7v2h2V9zm2-4h2v2h-2V5zm2 4h-2v2h2V9z" clip-rule="evenodd" />
+                    </svg>
+                </div>
+                <input type="text" id="department" name="department" placeholder="Department" required
+                       class="mt-1 block w-full pl-10 px-3 py-2 border border-gray-300 rounded-md shadow-sm placeholder-gray-400 focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm">
+            </div>
+
+            <div>
+                <select id="dutyChoice" name="dutyChoice" required
+                        class="mt-1 block w-full px-3 py-2 border border-gray-300 bg-white rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm">
+                    <option value="" disabled selected>Select your duty choice</option>
+                    <option value="Ideation">Ideation & Planning</option>
+                    <option value="Technical">Technical/Construction</option>
+                    <option value="Community">Community Engagement & Documentation</option>
+                    <option value="Cooking">Cooking</option>
+                    <option value="Cleaning">Cleaning & Sanitation</option>
+                    <option value="Buying">Buying/Procurement</option>
+                    <option value="Finance">Finance</option>
+                    <option value="Programs">Programs and Activities</option>
+                    <option value="Security">Security and Safety</option>
+                    <option value="Sports">Sports and Recreational</option>
+                   
+                </select>
+            </div>
+
+            <div>
+                <button type="submit"
+                        class="w-full flex justify-center py-3 px-4 border border-transparent rounded-md shadow-sm text-sm font-semibold text-white bg-green-600 hover:from-blue-600 hover:to-green-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-green-500 transition-transform duration-300 hover:scale-105">
+                    Sign Up
+                </button>
+            </div>
+        </form>
+    </div>
+
+    <div id="confirmationModal" class="fixed inset-0 bg-gray-800 bg-opacity-75 flex items-center justify-center p-4 invisible opacity-0">
+        <div class="bg-white rounded-lg p-6 shadow-xl w-full max-w-sm transform transition-all duration-300 scale-95">
+            <h3 class="text-xl font-bold mb-4 text-gray-900">Confirm Your Submission</h3>
+            <div id="confirmationDetails" class="text-sm text-gray-700 mb-6 space-y-3">
+                
+            </div>
+            <div class="flex justify-end space-x-3">
+                <button id="cancelConfirm"
+                        class="px-4 py-2 bg-gray-200 text-gray-800 rounded-md text-sm font-medium hover:bg-gray-300 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-gray-400">
+                    Edit
+                </button>
+                <button id="confirmSubmit"
+                        class="px-4 py-2 border border-transparent rounded-md text-sm font-medium text-white bg-green-600 hover:bg-green-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-green-500">
+                    Confirm & Submit
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const signupForm = document.getElementById('signupForm');
+        const confirmationModal = document.getElementById('confirmationModal');
+        const modalContent = confirmationModal.querySelector('.transform');
+        const confirmationDetails = document.getElementById('confirmationDetails');
+        const cancelConfirmBtn = document.getElementById('cancelConfirm');
+        const confirmSubmitBtn = document.getElementById('confirmSubmit');
+
+        let formData = {};
+
+        function showModal() {
+            confirmationModal.classList.remove('invisible');
+            confirmationModal.classList.add('opacity-100');
+            modalContent.classList.remove('scale-95');
+            modalContent.classList.add('scale-100');
+        }
+
+        function hideModal() {
+            modalContent.classList.remove('scale-100');
+            modalContent.classList.add('scale-95');
+            confirmationModal.classList.remove('opacity-100');
+            confirmationModal.classList.add('invisible');
+        }
+
+        signupForm.addEventListener('submit', function(event) {
+            event.preventDefault();
+
+            formData = {
+                name: document.getElementById('name').value,
+                phone: document.getElementById('phone').value,
+                department: document.getElementById('department').value,
+                dutyChoice: document.getElementById('dutyChoice').options[document.getElementById('dutyChoice').selectedIndex].text,
+            };
+
+            confirmationDetails.innerHTML = `
+                <div class="flex justify-between border-b pb-2"><span>Name:</span><strong class="text-right">${formData.name}</strong></div>
+                <div class="flex justify-between border-b pb-2"><span>Phone:</span><strong class="text-right">${formData.phone}</strong></div>
+                <div class="flex justify-between border-b pb-2"><span>Department:</span><strong class="text-right">${formData.department}</strong></div>
+                <div class="flex justify-between"><span>Duty Choice:</span><strong class="text-right text-green-600">${formData.dutyChoice}</strong></div>
+            `;
+            
+            showModal();
+        });
+
+        cancelConfirmBtn.addEventListener('click', hideModal);
+
+        confirmSubmitBtn.addEventListener('click', function() {
+            fetch('{% url "sign_up" %}', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json', 'X-CSRFToken': csrftoken },
+                body: JSON.stringify(formData)
+            })
+            .then(response => response.json())
+            .then(data => console.log('Form data submitted:', data));
+
+            
+            hideModal();
+            
+            
+            setTimeout(() => {
+                alert('Sign-up confirmed! Welcome.');
+                signupForm.reset();
+            }, 300);
+        });
+    </script>
+</body>
+</html>

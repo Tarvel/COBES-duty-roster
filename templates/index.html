@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Roster Homepage</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-100 min-h-screen flex flex-col">
+
+    <!-- Navbar -->
+    <nav class="bg-green-600 text-white shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <!-- Left -->
+                <div class="text-xl font-bold">
+                    COBES GROUP 12
+                </div>
+                <!-- Right -->
+                <div class="text-md">
+                    Hello, <span class="font-semibold">Tai</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="flex-grow flex items-center justify-center p-4">
+        <div class="bg-white p-8 rounded-lg shadow-md w-full max-w-md">
+            <h2 class="text-3xl font-bold mb-2 text-gray-800 text-center">
+                Roster & Timetable Portal
+            </h2>
+            <p class="text-center text-gray-600 mb-8">
+                Please select a page to view or manage.
+            </p>
+
+            <div class="space-y-4">
+                <!-- Link to the Sign-up Form -->
+                <a href="signup_form.html" 
+                   class="block w-full text-center px-4 py-3 bg-green-600 text-white font-semibold rounded-lg shadow-md hover:bg-green-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-green-500 transition duration-200">
+                    Member Sign-Up Form
+                </a>
+
+                <!-- Links to View Pages -->
+                <a href="roster.html" 
+                   class="block w-full text-center px-4 py-3 bg-gray-200 text-gray-800 font-semibold rounded-lg shadow-sm hover:bg-gray-300 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-gray-400 transition duration-200">
+                    View Two-Week Duty Roster
+                </a>
+
+                <a href="today_roster.html" 
+                   class="block w-full text-center px-4 py-3 bg-gray-200 text-gray-800 font-semibold rounded-lg shadow-sm hover:bg-gray-300 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-gray-400 transition duration-200">
+                    View Today's Duty Roster
+                </a>
+
+                <a href="food_timetable.html" 
+                   class="block w-full text-center px-4 py-3 bg-gray-200 text-gray-800 font-semibold rounded-lg shadow-sm hover:bg-gray-300 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-gray-400 transition duration-200">
+                    View Two-Week Food Timetable
+                </a>
+
+                <a href="today_food_timetable.html" 
+                   class="block w-full text-center px-4 py-3 bg-gray-200 text-gray-800 font-semibold rounded-lg shadow-sm hover:bg-gray-300 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-gray-400 transition duration-200">
+                    View Today's Food Timetable
+                </a>
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>
